@@ -5,6 +5,8 @@
 **Severity:** Medium. A paired Bluetooth soundbar is intermittently not reconnected after standby, with no sound until the user intervenes (and sometimes even manual "Connect" does nothing).
 **Reproducibility:** Intermittent; frequent in daily use.
 
+**Tracked upstream:** Android issue tracker [591364022](https://issuetracker.google.com/issues/591364022).
+
 ## Summary
 
 After the projector wakes from standby, the soundbar often does not reconnect automatically. Pressing "Connect" in *Settings → Remotes & Accessories* works most of the time, but sometimes does nothing at all, even after a full power cycle of the soundbar.

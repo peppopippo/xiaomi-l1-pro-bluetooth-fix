@@ -81,7 +81,7 @@ See [INSTALL.md](INSTALL.md).
 | Xiaomi Community | TODO | |
 | FORMOVIE | TODO | |
 | MediaTek (via Xiaomi/FORMOVIE) | TODO | |
-| Android (AOSP) issue tracker | TODO | |
+| Android issue tracker (Bluetooth) | Filed 2026-11-29 | [591364022](https://issuetracker.google.com/issues/591364022) |
 
 If you hit the same bug, please add your device, build number and a crash excerpt as an issue here, and send the same report to Xiaomi. More reports from different units are what gets firmware fixed.
 
