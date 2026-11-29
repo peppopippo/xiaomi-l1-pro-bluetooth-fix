@@ -82,7 +82,7 @@ See [INSTALL.md](INSTALL.md).
 | FORMOVIE | TODO | |
 | MediaTek (via Xiaomi/FORMOVIE) | TODO | |
 | Android issue tracker (Bluetooth) | Filed 2026-11-29 | [591364022](https://issuetracker.google.com/issues/591364022) |
-| Reddit r/GoogleTV | Posted 2026-11-29 | [thread](https://www.reddit.com/r/GoogleTV/comments/1y86qpt/fix_root_cause_xiaomi_smart_projector_l1_pro_wont/) |
+| Reddit r/GoogleTV | Posted 2026-11-29, removed by moderators (new account) | |
 
 If you hit the same bug, please add your device, build number and a crash excerpt as an issue here, and send the same report to Xiaomi. More reports from different units are what gets firmware fixed.
 
