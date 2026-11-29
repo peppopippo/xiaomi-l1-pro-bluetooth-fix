@@ -1,0 +1,17 @@
+# Xiaomi Smart Projector L1 Pro: Bluetooth soundbar not reconnecting after standby
+
+> Root cause and a working no-root fix for the Xiaomi Smart Projector L1 Pro (FORMOVIE C045RGN, Google TV, Android 14, MediaTek m7332) failing to reconnect to a Bluetooth soundbar/speaker after waking from standby.
+
+Symptom: after standby the Bluetooth audio device does not reconnect; Settings > Remotes & Accessories > Connect sometimes does nothing; a cold boot works.
+
+Cause: the MediaTek Bluetooth driver/HAL emits an unsolicited vendor COMMAND_STATUS (opcode 0xFCCE) around suspend/wake; Android's HciLayer asserts (`waiting_command_ == op_code`, e.g. waiting for 0x2043 LE_EXTENDED_CREATE_CONNECTION) and the Bluetooth process aborts. The vendor service com.mediatek.tv.service BluetoothReconnectService retries only once on SCREEN_ON, fails during the restart, and the A2DP connection policy for the device is left at 0 (CONNECTION_POLICY_FORBIDDEN), so all later connects are ignored.
+
+Fix: a watcher running as the adb shell user (has BLUETOOTH_PRIVILEGED) calls BluetoothA2dp.setConnectionPolicy(device, 100) and connect(device) on every screen-on event, with retries. Started at boot by Termux:Boot using adb over localhost:5555 (requires USB debugging ON). Connects in ~2 s.
+
+## Docs
+- [README](README.md): overview, symptoms, cause, fix
+- [BUG_REPORT](BUG_REPORT.md): formal bug report with environment, logs, analysis, suggested firmware fixes
+- [INSTALL](INSTALL.md): step-by-step setup
+
+## Search terms
+Xiaomi L1 Pro bluetooth soundbar standby, FORMOVIE C045RGN bluetooth, Google TV projector bluetooth not reconnecting, 0xfcce unknown opcode, LE_EXTENDED_CREATE_CONNECTION assertion waiting_command_, BluetoothReconnectService CONNECTION_POLICY_ALLOWED Fail, A2DP connection policy 0 forbidden, btmtk WoBLE crash
