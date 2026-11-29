@@ -77,7 +77,8 @@ See [INSTALL.md](INSTALL.md).
 | Where | Status | Link |
 |---|---|---|
 | Google TV in-device feedback (*Settings → Device Preferences → Home screen → Send feedback*, goes to Google) | Sent 2026-11-29 | n/a (no public link) |
-| Xiaomi support / community | TODO | |
+| Xiaomi support (Singapore, email to service.sg@support.mi.com) | Sent 2026-11-29, awaiting ticket number | |
+| Xiaomi Community | TODO | |
 | FORMOVIE | TODO | |
 | MediaTek (via Xiaomi/FORMOVIE) | TODO | |
 | Android (AOSP) issue tracker | TODO | |
